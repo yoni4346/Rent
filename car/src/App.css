@@ -1,0 +1,69 @@
+/* Reset default browser margins/padding */
+html,
+body,
+#root {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  min-height: 100vh;
+}
+
+/* Full-width layout */
+.app-container {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  width: 100%;
+}
+
+/* Main content area */
+.main-content {
+  flex: 1;
+  /* Takes remaining space */
+  width: 100%;
+}
+
+/* Back Button Styles */
+.back-button-floating {
+  position: fixed;
+  top: 20px;
+  left: 20px;
+  z-index: 1050;
+  /* Above navbar */
+  background: rgba(255, 255, 255, 0.9);
+  border: none;
+  border-radius: 50%;
+  width: 45px;
+  height: 45px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  color: #333;
+  font-size: 1.2rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  backdrop-filter: blur(5px);
+}
+
+.back-button-floating:hover {
+  background: #3b82f6;
+  color: white;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(59, 130, 246, 0.3);
+}
+
+.back-button-floating:active {
+  transform: translateY(0);
+}
+
+/* Adjust for small screens */
+@media (max-width: 768px) {
+  .back-button-floating {
+    top: 15px;
+    left: 15px;
+    width: 38px;
+    height: 38px;
+    font-size: 1rem;
+  }
+}

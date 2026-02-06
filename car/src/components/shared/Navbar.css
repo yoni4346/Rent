@@ -1,0 +1,102 @@
+.navbar {
+  transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+  background: rgba(0, 0, 0, 0.2);
+  /* Semi-transparent even at start */
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  padding: 20px 0;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.navbar.scrolled {
+  background: rgba(0, 0, 0, 0.85);
+  padding: 12px 0;
+  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.5);
+  border-bottom: 1px solid rgba(76, 235, 14, 0.2);
+}
+
+.navbar-brand {
+  font-weight: 800;
+  font-size: 1.65rem;
+  letter-spacing: 1px;
+  background: linear-gradient(135deg, #fff 0%, #4ceb0e 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  display: flex;
+  align-items: center;
+}
+
+.nav-link {
+  font-weight: 600;
+  font-size: 1rem;
+  color: rgba(255, 255, 255, 0.85) !important;
+  margin: 0 5px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  transition: all 0.3s ease;
+  position: relative;
+}
+
+.nav-link::after {
+  content: '';
+  position: absolute;
+  bottom: -5px;
+  left: 50%;
+  width: 0;
+  height: 2px;
+  background: #4ceb0e;
+  transition: all 0.3s ease;
+  transform: translateX(-50%);
+}
+
+.nav-link:hover::after,
+.nav-link.active::after {
+  width: 80%;
+}
+
+.nav-link:hover {
+  color: #4ceb0e !important;
+  transform: translateY(-2px);
+}
+
+.nav-link.active {
+  color: #4ceb0e !important;
+}
+
+#home:hover,
+#booking:hover,
+#browse:hover,
+#contact:hover,
+#about:hover {
+  color: #4ceb0e;
+}
+
+/* Mobile menu styles */
+.navbar-toggler {
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  color: white;
+  padding: 8px;
+  border-radius: 8px;
+  transition: all 0.3s ease;
+}
+
+.navbar-toggler:hover {
+  background: rgba(255, 255, 255, 0.1);
+}
+
+/* Show mobile menu when toggled */
+.navbar-collapse.show {
+  display: block !important;
+  background: rgba(0, 0, 0, 0.9);
+  padding: 20px;
+  border-radius: 20px;
+  margin-top: 15px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+@media (max-width: 992px) {
+  .navbar {
+    background: rgba(0, 0, 0, 0.8);
+  }
+}

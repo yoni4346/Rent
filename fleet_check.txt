@@ -1,0 +1,6 @@
+--- Current Car Status ---
+Lada carnony ($89): ID=68b1d10f5dda06701c65f2e0, Available=true
+Lada carnony ($2000): ID=697284072583689df57130cf, Available=false
+Lada wdjkejewjw ($150): ID=697867a867f2beb5ff92dec0, Available=true
+lada jkhewjkewjkewjk ($3000): ID=697c575f221d46c7a7a23ae0, Available=false
+toyo Mazda 3 ($300): ID=697f03b89266cdda147c971c, Available=true
